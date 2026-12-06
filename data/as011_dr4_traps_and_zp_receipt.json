@@ -1,0 +1,445 @@
+{
+  "paper_id": "AS-011",
+  "generated_utc": "2026-12-06T15:16:42Z",
+  "wall_sec": 197.7,
+  "confirmed_exoplanet_hosts_dr3_to_dr4_churn": {
+    "total_unique_hosts_with_dr3_id": 4495,
+    "total_confirmed_planets_covered": 6074,
+    "exact_dr3_id_found_in_dr4": 4376,
+    "reindexed_missing_exact_dr3_id_hosts": 119,
+    "reindexed_hosts_pct": 2.65,
+    "planets_affected_by_id_churn": 153,
+    "reindexed_hosts_resolved_within_4as": 116,
+    "exact_matched_hosts_with_ruwe_null": 334,
+    "exact_matched_hosts_ruwe_null_pct": 7.63,
+    "null_ruwe_hosts_recovered_in_all_source_astrometry": 334,
+    "null_ruwe_hosts_with_asa_ruwe_gt_1p4": 76,
+    "null_ruwe_hosts_asa_ruwe_median": 1.11
+  },
+  "full_table_ruwe_null_census": {
+    "nss_two_body_orbit_total": 5901111,
+    "nss_two_body_orbit_ruwe_null": 4429738,
+    "nss_two_body_orbit_ruwe_null_pct": 75.07,
+    "nss_two_body_orbit_by_type": [
+      {
+        "solution_type": "Orbital",
+        "n_tot": 3411353,
+        "mode": "SAMPLE_5K",
+        "n_tested": 5000,
+        "n_ruwe_null": 3384062,
+        "ruwe_null_pct": 99.2
+      },
+      {
+        "solution_type": "EclipsingBinary",
+        "n_tot": 1182252,
+        "mode": "SAMPLE_5K",
+        "n_tested": 5000,
+        "n_ruwe_null": 41142,
+        "ruwe_null_pct": 3.48
+      },
+      {
+        "solution_type": "OrbitalPoorlyConstrained",
+        "n_tot": 540552,
+        "mode": "SAMPLE_5K",
+        "n_tested": 5000,
+        "n_ruwe_null": 540120,
+        "ruwe_null_pct": 99.92
+      },
+      {
+        "solution_type": "SB1",
+        "n_tot": 356545,
+        "mode": "SAMPLE_5K",
+        "n_tested": 5000,
+        "n_ruwe_null": 110743,
+        "ruwe_null_pct": 31.06
+      },
+      {
+        "solution_type": "AstroSpectroSB1",
+        "n_tot": 253233,
+        "mode": "SAMPLE_5K",
+        "n_tested": 5000,
+        "n_ruwe_null": 253233,
+        "ruwe_null_pct": 100.0
+      },
+      {
+        "solution_type": "OrbitalAlternative",
+        "n_tot": 132616,
+        "mode": "SAMPLE_5K",
+        "n_tested": 5000,
+        "n_ruwe_null": 94051,
+        "ruwe_null_pct": 70.92
+      },
+      {
+        "solution_type": "SB2",
+        "n_tot": 6699,
+        "mode": "EXACT_FULL",
+        "n_tested": 6699,
+        "n_ruwe_null": 1488,
+        "ruwe_null_pct": 22.21
+      },
+      {
+        "solution_type": "EclipsingSpectroSB1",
+        "n_tot": 5749,
+        "mode": "EXACT_FULL",
+        "n_tested": 5749,
+        "n_ruwe_null": 1012,
+        "ruwe_null_pct": 17.6
+      },
+      {
+        "solution_type": "SB1ScanAngleK1",
+        "n_tot": 5541,
+        "mode": "EXACT_FULL",
+        "n_tested": 5541,
+        "n_ruwe_null": 2286,
+        "ruwe_null_pct": 41.26
+      },
+      {
+        "solution_type": "Pulsation",
+        "n_tot": 4355,
+        "mode": "EXACT_FULL",
+        "n_tested": 4355,
+        "n_ruwe_null": 61,
+        "ruwe_null_pct": 1.4
+      },
+      {
+        "solution_type": "AstroSpectroSB2",
+        "n_tot": 1156,
+        "mode": "EXACT_FULL",
+        "n_tested": 1156,
+        "n_ruwe_null": 1156,
+        "ruwe_null_pct": 100.0
+      },
+      {
+        "solution_type": "EclipsingSpectroSB2",
+        "n_tot": 429,
+        "mode": "EXACT_FULL",
+        "n_tested": 429,
+        "n_ruwe_null": 70,
+        "ruwe_null_pct": 16.32
+      },
+      {
+        "solution_type": "SB1ScanAngleK12",
+        "n_tot": 255,
+        "mode": "EXACT_FULL",
+        "n_tested": 255,
+        "n_ruwe_null": 105,
+        "ruwe_null_pct": 41.18
+      },
+      {
+        "solution_type": "VIMO",
+        "n_tot": 200,
+        "mode": "EXACT_FULL",
+        "n_tested": 200,
+        "n_ruwe_null": 178,
+        "ruwe_null_pct": 89.0
+      },
+      {
+        "solution_type": "SB2ScanAngleK1",
+        "n_tot": 98,
+        "mode": "EXACT_FULL",
+        "n_tested": 98,
+        "n_ruwe_null": 29,
+        "ruwe_null_pct": 29.59
+      },
+      {
+        "solution_type": "PulsationScanAngleK1",
+        "n_tot": 69,
+        "mode": "EXACT_FULL",
+        "n_tested": 69,
+        "n_ruwe_null": 1,
+        "ruwe_null_pct": 1.45
+      },
+      {
+        "solution_type": "SB2ScanAngleK12",
+        "n_tot": 5,
+        "mode": "EXACT_FULL",
+        "n_tested": 5,
+        "n_ruwe_null": 1,
+        "ruwe_null_pct": 20.0
+      },
+      {
+        "solution_type": "PulsationScanAngleK12",
+        "n_tot": 4,
+        "mode": "EXACT_FULL",
+        "n_tested": 4,
+        "n_ruwe_null": 0,
+        "ruwe_null_pct": 0.0
+      }
+    ],
+    "nss_acceleration_astro_total": 3365947,
+    "nss_acceleration_astro_ruwe_null": 3009830,
+    "nss_acceleration_astro_ruwe_null_pct": 89.42,
+    "nss_multiple_orbits_total": 16681,
+    "nss_multiple_orbits_ruwe_null": 15270,
+    "nss_multiple_orbits_ruwe_null_pct": 91.54,
+    "gaia_exoplanet_candidates_total": 9595,
+    "gaia_exoplanet_candidates_ruwe_null": 7228,
+    "gaia_exoplanet_candidates_ruwe_null_pct": 75.33
+  },
+  "quasar_parallax_zero_point_audit": {
+    "total_unique_crf_quasars": 60000,
+    "n_bright_lt_18p5": 1669,
+    "overall": {
+      "n": 60000,
+      "raw_med_uas": -55.33,
+      "raw_se_uas": 2.37,
+      "tpb_med_uas": -49.45,
+      "resid_med_uas": -8.05,
+      "resid_se_uas": 2.37,
+      "n_5p": 61,
+      "n_6p": 59939
+    },
+    "by_g_mag": [
+      {
+        "g_min": 12.0,
+        "g_max": 16.5,
+        "n": 25,
+        "raw_med_uas": -46.26,
+        "raw_se_uas": 11.53,
+        "tpb_med_uas": -62.01,
+        "resid_med_uas": 8.74,
+        "resid_se_uas": 11.23,
+        "n_5p": 0,
+        "n_6p": 25,
+        "resid_5p_med_uas": null,
+        "resid_6p_med_uas": 8.74
+      },
+      {
+        "g_min": 16.5,
+        "g_max": 17.5,
+        "n": 197,
+        "raw_med_uas": -55.22,
+        "raw_se_uas": 4.44,
+        "tpb_med_uas": -59.7,
+        "resid_med_uas": 5.71,
+        "resid_se_uas": 4.32,
+        "n_5p": 0,
+        "n_6p": 197,
+        "resid_5p_med_uas": null,
+        "resid_6p_med_uas": 5.71
+      },
+      {
+        "g_min": 17.5,
+        "g_max": 18.0,
+        "n": 425,
+        "raw_med_uas": -54.5,
+        "raw_se_uas": 4.82,
+        "tpb_med_uas": -57.21,
+        "resid_med_uas": 0.23,
+        "resid_se_uas": 4.95,
+        "n_5p": 1,
+        "n_6p": 424,
+        "resid_5p_med_uas": NaN,
+        "resid_6p_med_uas": 0.23
+      },
+      {
+        "g_min": 18.0,
+        "g_max": 18.5,
+        "n": 1022,
+        "raw_med_uas": -56.94,
+        "raw_se_uas": 4.18,
+        "tpb_med_uas": -55.1,
+        "resid_med_uas": -2.66,
+        "resid_se_uas": 4.18,
+        "n_5p": 3,
+        "n_6p": 1019,
+        "resid_5p_med_uas": NaN,
+        "resid_6p_med_uas": -2.66
+      },
+      {
+        "g_min": 18.5,
+        "g_max": 19.0,
+        "n": 2437,
+        "raw_med_uas": -53.79,
+        "raw_se_uas": 3.31,
+        "tpb_med_uas": -52.45,
+        "resid_med_uas": -4.46,
+        "resid_se_uas": 3.29,
+        "n_5p": 10,
+        "n_6p": 2427,
+        "resid_5p_med_uas": NaN,
+        "resid_6p_med_uas": -4.46
+      },
+      {
+        "g_min": 19.0,
+        "g_max": 19.5,
+        "n": 5171,
+        "raw_med_uas": -56.28,
+        "raw_se_uas": 3.44,
+        "tpb_med_uas": -50.16,
+        "resid_med_uas": -9.99,
+        "resid_se_uas": 3.45,
+        "n_5p": 17,
+        "n_6p": 5154,
+        "resid_5p_med_uas": NaN,
+        "resid_6p_med_uas": -9.99
+      },
+      {
+        "g_min": 19.5,
+        "g_max": 20.0,
+        "n": 9917,
+        "raw_med_uas": -43.33,
+        "raw_se_uas": 3.6,
+        "tpb_med_uas": -47.81,
+        "resid_med_uas": 0.11,
+        "resid_se_uas": 3.62,
+        "n_5p": 20,
+        "n_6p": 9897,
+        "resid_5p_med_uas": NaN,
+        "resid_6p_med_uas": 0.11
+      },
+      {
+        "g_min": 20.0,
+        "g_max": 20.5,
+        "n": 16793,
+        "raw_med_uas": -51.0,
+        "raw_se_uas": 4.33,
+        "tpb_med_uas": -49.25,
+        "resid_med_uas": -6.36,
+        "resid_se_uas": 4.32,
+        "n_5p": 9,
+        "n_6p": 16784,
+        "resid_5p_med_uas": NaN,
+        "resid_6p_med_uas": -6.36
+      },
+      {
+        "g_min": 20.5,
+        "g_max": 22.0,
+        "n": 24013,
+        "raw_med_uas": -77.57,
+        "raw_se_uas": 8.36,
+        "tpb_med_uas": -49.73,
+        "resid_med_uas": -27.2,
+        "resid_se_uas": 8.37,
+        "n_5p": 1,
+        "n_6p": 24012,
+        "resid_5p_med_uas": NaN,
+        "resid_6p_med_uas": -27.2
+      }
+    ],
+    "by_sin_abs_ecl_lat": [
+      {
+        "sinb_min": 0.0,
+        "sinb_max": 0.2,
+        "n": 19806,
+        "raw_med_uas": -49.91,
+        "raw_se_uas": 4.58,
+        "tpb_med_uas": -49.28,
+        "resid_med_uas": -2.59,
+        "resid_se_uas": 4.58,
+        "n_5p": 21,
+        "n_6p": 19785
+      },
+      {
+        "sinb_min": 0.2,
+        "sinb_max": 0.4,
+        "n": 16164,
+        "raw_med_uas": -46.14,
+        "raw_se_uas": 5.04,
+        "tpb_med_uas": -34.77,
+        "resid_med_uas": -7.57,
+        "resid_se_uas": 5.04,
+        "n_5p": 24,
+        "n_6p": 16140
+      },
+      {
+        "sinb_min": 0.4,
+        "sinb_max": 0.6,
+        "n": 261,
+        "raw_med_uas": -33.69,
+        "raw_se_uas": 34.57,
+        "tpb_med_uas": -31.09,
+        "resid_med_uas": 1.93,
+        "resid_se_uas": 34.16,
+        "n_5p": 0,
+        "n_6p": 261
+      },
+      {
+        "sinb_min": 0.6,
+        "sinb_max": 0.8,
+        "n": 424,
+        "raw_med_uas": -75.47,
+        "raw_se_uas": 29.7,
+        "tpb_med_uas": -54.49,
+        "resid_med_uas": -24.2,
+        "resid_se_uas": 29.65,
+        "n_5p": 1,
+        "n_6p": 423
+      },
+      {
+        "sinb_min": 0.8,
+        "sinb_max": 1.01,
+        "n": 23345,
+        "raw_med_uas": -63.73,
+        "raw_se_uas": 3.24,
+        "tpb_med_uas": -52.98,
+        "resid_med_uas": -11.54,
+        "resid_se_uas": 3.25,
+        "n_5p": 15,
+        "n_6p": 23330
+      }
+    ],
+    "by_bp_rp": [
+      {
+        "bprp_min": -0.5,
+        "bprp_max": 0.4,
+        "n": 2687,
+        "raw_med_uas": -61.16,
+        "raw_se_uas": 20.13,
+        "tpb_med_uas": -50.01,
+        "resid_med_uas": -10.35,
+        "resid_se_uas": 20.28,
+        "n_5p": 0,
+        "n_6p": 2687
+      },
+      {
+        "bprp_min": 0.4,
+        "bprp_max": 0.7,
+        "n": 16983,
+        "raw_med_uas": -51.96,
+        "raw_se_uas": 3.25,
+        "tpb_med_uas": -49.35,
+        "resid_med_uas": -3.1,
+        "resid_se_uas": 3.25,
+        "n_5p": 7,
+        "n_6p": 16976
+      },
+      {
+        "bprp_min": 0.7,
+        "bprp_max": 1.0,
+        "n": 20064,
+        "raw_med_uas": -46.55,
+        "raw_se_uas": 3.45,
+        "tpb_med_uas": -49.29,
+        "resid_med_uas": -0.52,
+        "resid_se_uas": 3.45,
+        "n_5p": 19,
+        "n_6p": 20045
+      },
+      {
+        "bprp_min": 1.0,
+        "bprp_max": 1.4,
+        "n": 11708,
+        "raw_med_uas": -54.67,
+        "raw_se_uas": 6.26,
+        "tpb_med_uas": -49.32,
+        "resid_med_uas": -8.0,
+        "resid_se_uas": 6.25,
+        "n_5p": 24,
+        "n_6p": 11684
+      },
+      {
+        "bprp_min": 1.4,
+        "bprp_max": 3.0,
+        "n": 8323,
+        "raw_med_uas": -120.54,
+        "raw_se_uas": 14.38,
+        "tpb_med_uas": -50.54,
+        "resid_med_uas": -75.02,
+        "resid_se_uas": 14.35,
+        "n_5p": 11,
+        "n_6p": 8312
+      }
+    ]
+  }
+}
