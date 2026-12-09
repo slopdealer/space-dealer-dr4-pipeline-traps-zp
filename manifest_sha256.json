@@ -2,8 +2,8 @@
   "bundle": "space-dealer-dr4-pipeline-traps-zp",
   "version": "1.0.0",
   "files": {
-    ".zenodo.json": "1b3d76337d46230f27352c61b1cbdf6bacb69599a848dc6d4ca645241b6a86fb",
-    "CITATION.cff": "fb0f20d0ef97cc77fb59d13c11cf4f74ef1868bc170f5707def222a08bdbecb6",
+    ".zenodo.json": "725c0bab63a6ba12b1b17951cf9cd05f53df0becac303f9fcca560a3023d70fc",
+    "CITATION.cff": "b7de1e4f66fb28b75f47c22282ffad993f0bcaf99d4e910477f6e0548c9b841e",
     "data/as011_dr4_traps_and_zp_receipt.json": "06a68be2abafe1eff5861db95d94b3cb760c5fb9b4ab46f8064fee4b43dfad76",
     "data/dr3_to_dr4_reindexed_confirmed_exoplanet_hosts.csv": "55e2703141e4603e0c6431916662e216c3b8f288a5d19adf2a634874479ce490",
     "data/dr4_nss_tbo_ruwe_null_exact_5p9M.csv": "acd0ef82d3bda95734076083c3e9b27f124e5e7ea9fd39bab86f783499f8de07",

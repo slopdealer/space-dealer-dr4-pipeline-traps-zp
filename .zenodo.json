@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 migration checks: exoplanet host source_id changes, RUWE stored outside gaia_source for non-single-star solutions, and a quasar parallax zero-point sample (AS-011)",
   "upload_type": "dataset",
-  "description": "Reproducible Gaia DR4 migration and calibration archive from Space Dealer (Slop Dealer Research Institute, Register ID AS-011). Documents three immediate pipeline traps in Gaia DR4: (1) 119 of 4,495 unique confirmed exoplanet hosts (2.65%, covering 153 confirmed planets) lost their exact Gaia DR3 source_id in DR4, with 116 of 119 re-resolved within 4 arcseconds; (2) gaia_source.ruwe IS NULL for 75.07% of nss_two_body_orbit (99.2% of Orbital, 100.0% of AstroSpectroSB1), 89.42% of nss_acceleration_astro, 91.54% of nss_multiple_orbits, 75.33% of gaia_exoplanet_candidates, and 7.63% (334/4,376) of confirmed exoplanet hosts (100% recoverable in all_source_astrometry, exposing 76 hosts with RUWE > 1.4); and (3) a 60,000-quasar all-sky Gaia-CRF audit showing a -55.33 +/- 2.37 uas raw parallax zero-point and residual under-correction in tentative_parallax_bias at faint magnitudes (G >= 20.5: -27.20 +/- 8.37 uas) and red colors (BP-RP >= 1.4: -75.02 +/- 14.35 uas).",
+  "description": "Of 4,495 confirmed exoplanet hosts with Gaia DR3 identifiers, 119 (2.65%) do not appear under the same source_id in Gaia DR4; 116 are found within 4 arcsec, most within 0.1 arcsec, as expected from routine identifier changes between releases. For sources with a non-single-star solution gaia_source.ruwe is NULL and the single-star RUWE sits in all_source_astrometry, so a DR3-style cut such as ruwe < 1.4 drops them: unordered 5,000-row samples suggest this covers most Orbital and acceleration solutions, and among exact-matched planet hosts it covers 334, of which 76 have RUWE above 1.4. In 60,000 Gaia-CRF quasars drawn from five source_id ranges (not an all-sky sample), tentative_parallax_bias leaves residuals of -27 +/- 8 uas at G >= 20.5 and -75 +/- 14 uas at BP-RP >= 1.4, which may partly reflect sky position. Version 1.1.0 (2026-12-09) carries the revised title and summary. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-011/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -24,5 +24,6 @@
       "relation": "isSupplementTo",
       "scheme": "url"
     }
-  ]
+  ],
+  "publication_date": "2026-12-09"
 }
