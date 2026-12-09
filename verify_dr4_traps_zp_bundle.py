@@ -52,7 +52,7 @@ def main() -> int:
     # Public hygiene check (no private paths or em-dashes in text files)
     banned = ["H:\\Projects", "C:\\Users", "/opt/zkgolf", "\u2014", "AstroCore", "AstroGuard", "Shovel"]
     leaks = []
-    for p in PACK.rglob("*"):
+    for p in [q for q in PACK.rglob("*") if ".git" not in q.parts]:
         if p.is_file() and p.suffix.lower() in (".md", ".json", ".cff", ".py", ".csv") and p.name != "verify_dr4_traps_zp_bundle.py":
             t = p.read_text(encoding="utf-8", errors="ignore")
             for b in banned:

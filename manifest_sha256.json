@@ -5,11 +5,11 @@
     ".zenodo.json": "77f1ff99ba0225aa072b708681294a10d6fe85e152cf171c82bbe582173af64c",
     "CITATION.cff": "78091fe2be1444638ab93d82324c65f5b1b99861b49cf0cae0352d4390ea6c32",
     "data/as011_dr4_traps_and_zp_receipt.json": "06a68be2abafe1eff5861db95d94b3cb760c5fb9b4ab46f8064fee4b43dfad76",
-    "data/dr3_to_dr4_reindexed_confirmed_exoplanet_hosts.csv": "83611a36e11fd8a3f1548eceb118fba6751c445be47bd9dc590ccaeca70dfc45",
-    "data/dr4_nss_tbo_ruwe_null_exact_5p9M.csv": "77dbc824cafdc6c8964aa8e45b38ca4817373e9db5b4e8b62d60c5caf9fc19fd",
-    "data/dr4_qso_zp_by_bprp.csv": "a42bf7dcdf7728c52d31a84347fc6efec87cc554150d3e88ee5010db876edef8",
-    "data/dr4_qso_zp_by_ecl_lat.csv": "626768e91396c770b3f19e8fd1f20a207437685512c40374dce956a68e708146",
-    "data/dr4_qso_zp_by_gmag.csv": "b86008783c381d44ca8c29049cfc30d5c622891504d921117c193c6d4320170a",
+    "data/dr3_to_dr4_reindexed_confirmed_exoplanet_hosts.csv": "55e2703141e4603e0c6431916662e216c3b8f288a5d19adf2a634874479ce490",
+    "data/dr4_nss_tbo_ruwe_null_exact_5p9M.csv": "acd0ef82d3bda95734076083c3e9b27f124e5e7ea9fd39bab86f783499f8de07",
+    "data/dr4_qso_zp_by_bprp.csv": "81961a35b24c71e80a6885c295e2cb26cb983a6144f93fd3f8933ef24845f2ad",
+    "data/dr4_qso_zp_by_ecl_lat.csv": "a3ed5736a754531de874c84746d15daf003bb030f915fccf21e90b30b6c3a85e",
+    "data/dr4_qso_zp_by_gmag.csv": "af4e836184652fc09defd0d34c7391334ac2c703d26e867bd8a60f72820a2566",
     "figures/fig1_dr4_ruwe_null_and_id_churn.pdf": "0b177e86144411683474f5a98b9f49fa198bb8668691ecdf145ec0f36783e82a",
     "figures/fig1_dr4_ruwe_null_and_id_churn.png": "651099d596023ff60224d791cb6d251175fe933c6b78822443adcce934eedd3e",
     "figures/fig2_dr4_quasar_zp_60k_map.pdf": "a4d51047b6513f760b8c004ac713e7faa29f1a87ab3f453699cf46a10e337960",
@@ -18,6 +18,6 @@
     "README.md": "aec31ac6656a93c9d3c4729e84a9dd624391dde778015ff7a9eac13188920801",
     "scripts/make_as011_figures.py": "422041a2d0a70f7b2010e946abf25d857124f44ebb3efd6677702a8fb53dc089",
     "scripts/run_as011_dr4_traps_and_zp.py": "65e83c482bd11a504e7dec34bb501a9984e6864b90f0b7a5824f2720194b49e4",
-    "verify_dr4_traps_zp_bundle.py": "cb3000f04e6a35c82bd06541ae8b4c123d7c712930070af971de43a64e8d3b62"
+    "verify_dr4_traps_zp_bundle.py": "94fdeb50b30ceffe6e40f5c4744c37b63131d0b75a60ab763aa4e651725e2bed"
   }
 }
