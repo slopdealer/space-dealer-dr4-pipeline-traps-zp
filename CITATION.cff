@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this Gaia DR4 migration audit or the re-indexed confirmed exoplanet host table, please cite this repository."
-title: "Day-4 Gaia DR4 Pipeline Traps: Confirmed Exoplanet DR3-to-DR4 source_id Re-Indexing, RUWE=NULL Silent Deletion Across 9.29 Million Non-Single-Star Solutions, and a 60,000-Quasar Parallax Zero-Point Residual Map"
+title: "Gaia DR4 migration checks: exoplanet host source_id changes, RUWE stored outside gaia_source for non-single-star solutions, and a quasar parallax zero-point sample (AS-011)"
 type: dataset
 authors:
   - family-names: Russell

@@ -2,8 +2,8 @@
   "bundle": "space-dealer-dr4-pipeline-traps-zp",
   "version": "1.0.0",
   "files": {
-    ".zenodo.json": "77f1ff99ba0225aa072b708681294a10d6fe85e152cf171c82bbe582173af64c",
-    "CITATION.cff": "78091fe2be1444638ab93d82324c65f5b1b99861b49cf0cae0352d4390ea6c32",
+    ".zenodo.json": "1b3d76337d46230f27352c61b1cbdf6bacb69599a848dc6d4ca645241b6a86fb",
+    "CITATION.cff": "fb0f20d0ef97cc77fb59d13c11cf4f74ef1868bc170f5707def222a08bdbecb6",
     "data/as011_dr4_traps_and_zp_receipt.json": "06a68be2abafe1eff5861db95d94b3cb760c5fb9b4ab46f8064fee4b43dfad76",
     "data/dr3_to_dr4_reindexed_confirmed_exoplanet_hosts.csv": "55e2703141e4603e0c6431916662e216c3b8f288a5d19adf2a634874479ce490",
     "data/dr4_nss_tbo_ruwe_null_exact_5p9M.csv": "acd0ef82d3bda95734076083c3e9b27f124e5e7ea9fd39bab86f783499f8de07",
@@ -15,7 +15,7 @@
     "figures/fig2_dr4_quasar_zp_60k_map.pdf": "a4d51047b6513f760b8c004ac713e7faa29f1a87ab3f453699cf46a10e337960",
     "figures/fig2_dr4_quasar_zp_60k_map.png": "b61c23b4262b3dce332bb1cc09c3b12860443decb85918a44d78f5d79332f1a9",
     "LICENSE": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4",
-    "README.md": "aec31ac6656a93c9d3c4729e84a9dd624391dde778015ff7a9eac13188920801",
+    "README.md": "a75404bdaed11dc8f780d0dc875aeaf32ea75243c571e32ad0de745085f478a7",
     "scripts/make_as011_figures.py": "422041a2d0a70f7b2010e946abf25d857124f44ebb3efd6677702a8fb53dc089",
     "scripts/run_as011_dr4_traps_and_zp.py": "65e83c482bd11a504e7dec34bb501a9984e6864b90f0b7a5824f2720194b49e4",
     "verify_dr4_traps_zp_bundle.py": "94fdeb50b30ceffe6e40f5c4744c37b63131d0b75a60ab763aa4e651725e2bed"
